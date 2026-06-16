@@ -1,0 +1,115 @@
+import Image from "next/image";
+import { Container } from "@/components/layout/Container";
+import { Section } from "@/components/layout/Section";
+import { RevealGroup, RevealItem } from "@/components/motion/RevealGroup";
+import { Divider } from "@/components/ui/Divider";
+import { footerNav } from "@/data/footer";
+
+export function SiteFooter() {
+  return (
+    <Section className="bg-dark pb-0 pt-16 text-on-dark">
+      <Container>
+        <RevealGroup className="space-y-10">
+          <RevealItem>
+            <Divider onDark />
+          </RevealItem>
+          <RevealGroup
+            nested
+            stagger={100}
+            className="grid gap-10 md:grid-cols-2 xl:grid-cols-3"
+          >
+            <RevealItem>
+              <div className="space-y-4">
+                <h3 className="font-body text-base">{footerNav.nav.title}</h3>
+                <ul className="space-y-2">
+                  {footerNav.nav.links.map((link) => (
+                    <li key={link}>
+                      <button
+                        type="button"
+                        className="font-body text-sm text-on-dark/85 transition-colors hover:text-on-dark"
+                      >
+                        {link}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </RevealItem>
+
+            <RevealItem>
+              <div className="space-y-4">
+                <h3 className="font-body text-base">{footerNav.products.title}</h3>
+                <ul className="space-y-2">
+                  {footerNav.products.links.map((link) => (
+                    <li key={link}>
+                      <button
+                        type="button"
+                        className="font-body text-sm text-on-dark/85 transition-colors hover:text-on-dark"
+                      >
+                        {link}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </RevealItem>
+
+            <RevealItem>
+              <div className="space-y-4">
+                <h3 className="font-body text-base">
+                  {footerNav.customerService.title}
+                </h3>
+                <div className="space-y-3 font-body text-sm text-on-dark/85">
+                  <p>{footerNav.customerService.phone}</p>
+                  <div>
+                    <p className="text-base text-on-dark">General Inquiries:</p>
+                    <p>{footerNav.customerService.general}</p>
+                  </div>
+                  <div>
+                    <p className="text-base text-on-dark">
+                      Additional Support Inquires:
+                    </p>
+                    <p>{footerNav.customerService.support}</p>
+                  </div>
+                </div>
+              </div>
+            </RevealItem>
+          </RevealGroup>
+
+          <RevealItem>
+            <Divider onDark />
+          </RevealItem>
+          <RevealItem>
+            <div className="flex flex-col gap-4 pb-10 text-sm sm:flex-row sm:items-center sm:justify-between">
+              <p className="font-body text-sm">@2026 MARS Rights Reserved.</p>
+              <div className="flex gap-6">
+                {footerNav.legal.map((link) => (
+                  <button
+                    key={link}
+                    type="button"
+                    className="font-body text-sm text-on-dark/85 underline underline-offset-4 transition-colors hover:text-on-dark"
+                  >
+                    {link}
+                  </button>
+                ))}
+              </div>
+            </div>
+          </RevealItem>
+        </RevealGroup>
+      </Container>
+
+      <RevealGroup start="top 95%">
+        <RevealItem aria-hidden className="w-full">
+          <Image
+            src="/images/footer-mars-logo.png"
+            alt=""
+            width={1024}
+            height={367}
+            className="h-auto w-full"
+            priority={false}
+          />
+        </RevealItem>
+      </RevealGroup>
+    </Section>
+  );
+}
