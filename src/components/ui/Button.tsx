@@ -11,7 +11,7 @@ type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
   children: ReactNode;
 };
 
-const variantStyles: Record<ButtonVariant, string> = {
+export const buttonStyles: Record<ButtonVariant, string> = {
   "primary-white":
     "bg-white text-primary hover:bg-white/90 focus-visible:ring-white/60",
   "primary-dark":
@@ -36,7 +36,7 @@ export function Button({
       type={type}
       className={cn(
         "inline-flex h-14 items-center justify-center gap-2.5 rounded-[2rem] px-10 text-base font-normal transition-colors focus-visible:outline-none focus-visible:ring-2",
-        variantStyles[variant],
+        buttonStyles[variant],
         fullWidth && "w-full",
         className,
       )}

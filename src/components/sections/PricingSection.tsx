@@ -45,7 +45,7 @@ export function PricingSection() {
           <RevealGroup
             nested
             stagger={100}
-            className="hidden w-full gap-2 md:grid md:grid-cols-3"
+            className="hidden w-full gap-2 md:grid md:grid-cols-2 xl:grid-cols-4"
           >
             {products.map((product) => (
               <RevealItem key={product.id}>

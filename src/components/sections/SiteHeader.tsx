@@ -1,15 +1,25 @@
+import Link from "next/link";
 import { Container } from "@/components/layout/Container";
-import { Button } from "@/components/ui/Button";
+import { NavMenu } from "@/components/navigation/NavMenu";
 import { Logo } from "@/components/ui/Logo";
+import { getAllProducts } from "@/data/products";
+import { cn } from "@/lib/utils";
 
-export function SiteHeader() {
+type SiteHeaderProps = {
+  onDark?: boolean;
+  className?: string;
+};
+
+export function SiteHeader({ onDark = true, className }: SiteHeaderProps) {
+  const products = getAllProducts();
+
   return (
-    <header className="absolute inset-x-0 top-0 z-20">
+    <header className={cn("absolute inset-x-0 top-0 z-20", className)}>
       <Container className="flex h-14 items-center justify-between md:h-16">
-        <Logo />
-        <Button showDot className="hidden h-11 px-6 sm:inline-flex">
-          Get Started
-        </Button>
+        <Link href="/" className="transition-opacity hover:opacity-80">
+          <Logo onDark={onDark} />
+        </Link>
+        <NavMenu products={products} onDark={onDark} />
       </Container>
     </header>
   );

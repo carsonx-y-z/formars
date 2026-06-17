@@ -5,7 +5,6 @@ export const footerNav = {
   },
   products: {
     title: "Products",
-    links: ["TRT Injection", "4 IN 1 ED", "TRT Pills"],
   },
   customerService: {
     title: "For customer service:",
@@ -13,7 +12,12 @@ export const footerNav = {
     general: "contact@formars.care",
     support: "support@formars.care",
   },
-  legal: ["Privacy", "Terms & Conditions"],
+  legal: [
+    { label: "Terms of Service", href: "/terms" },
+    { label: "Privacy Policy", href: "/privacy" },
+    { label: "Refund Policy", href: "/refund" },
+    { label: "Shipping & Delivery", href: "/shipping" },
+  ],
 } as const;
 
 export const promoText =

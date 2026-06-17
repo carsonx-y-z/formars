@@ -6,6 +6,7 @@ import { Section } from "@/components/layout/Section";
 import { RevealGroup, RevealItem } from "@/components/motion/RevealGroup";
 import { SectionHeader } from "@/components/patterns/SectionHeader";
 import { Button } from "@/components/ui/Button";
+import { AnimatedAccordionContent } from "@/components/ui/AnimatedAccordionContent";
 import { Divider } from "@/components/ui/Divider";
 import { faqItems } from "@/data/faq";
 
@@ -25,7 +26,6 @@ export function FaqSection() {
               <Accordion.Root
                 type="single"
                 collapsible
-                defaultValue={faqItems[4]?.id}
                 className="space-y-3"
               >
                 {faqItems.map((item) => (
@@ -39,16 +39,18 @@ export function FaqSection() {
                         <span className="font-body text-lg leading-5 text-primary">
                           {item.question}
                         </span>
-                        <span className="inline-flex size-12 shrink-0 items-center justify-center rounded-full bg-dark text-2xl leading-none text-on-dark transition-transform group-data-[state=open]:rotate-45">
+                        <span className="inline-flex size-12 shrink-0 items-center justify-center rounded-full bg-dark text-2xl leading-none text-on-dark transition-transform duration-300 ease-out group-data-[state=open]:rotate-45">
                           +
                         </span>
                       </Accordion.Trigger>
                     </Accordion.Header>
-                    <Accordion.Content className="px-6 pb-5">
-                      <p className="max-w-2xl font-body text-base font-light leading-5 text-primary/80">
-                        {item.answer}
-                      </p>
-                    </Accordion.Content>
+                    <AnimatedAccordionContent>
+                      <div className="px-6 pb-5">
+                        <p className="max-w-2xl font-body text-base font-light leading-5 text-primary/80">
+                          {item.answer}
+                        </p>
+                      </div>
+                    </AnimatedAccordionContent>
                   </Accordion.Item>
                 ))}
               </Accordion.Root>

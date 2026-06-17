@@ -1,11 +1,15 @@
 import Image from "next/image";
+import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { Section } from "@/components/layout/Section";
 import { RevealGroup, RevealItem } from "@/components/motion/RevealGroup";
 import { Divider } from "@/components/ui/Divider";
 import { footerNav } from "@/data/footer";
+import { getAllProducts } from "@/data/products";
 
 export function SiteFooter() {
+  const products = getAllProducts();
+
   return (
     <Section className="bg-dark pb-0 pt-16 text-on-dark">
       <Container>
@@ -40,14 +44,14 @@ export function SiteFooter() {
               <div className="space-y-4">
                 <h3 className="font-body text-base">{footerNav.products.title}</h3>
                 <ul className="space-y-2">
-                  {footerNav.products.links.map((link) => (
-                    <li key={link}>
-                      <button
-                        type="button"
+                  {products.map((product) => (
+                    <li key={product.slug}>
+                      <Link
+                        href={`/products/${product.slug}`}
                         className="font-body text-sm text-on-dark/85 transition-colors hover:text-on-dark"
                       >
-                        {link}
-                      </button>
+                        {product.name}
+                      </Link>
                     </li>
                   ))}
                 </ul>
@@ -82,15 +86,15 @@ export function SiteFooter() {
           <RevealItem>
             <div className="flex flex-col gap-4 pb-10 text-sm sm:flex-row sm:items-center sm:justify-between">
               <p className="font-body text-sm">@2026 MARS Rights Reserved.</p>
-              <div className="flex gap-6">
+              <div className="flex flex-wrap gap-x-6 gap-y-2">
                 {footerNav.legal.map((link) => (
-                  <button
-                    key={link}
-                    type="button"
+                  <Link
+                    key={link.href}
+                    href={link.href}
                     className="font-body text-sm text-on-dark/85 underline underline-offset-4 transition-colors hover:text-on-dark"
                   >
-                    {link}
-                  </button>
+                    {link.label}
+                  </Link>
                 ))}
               </div>
             </div>
