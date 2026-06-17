@@ -1,5 +1,6 @@
 "use client";
 
+import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
@@ -12,7 +13,11 @@ type NavMenuProps = {
   onDark?: boolean;
 };
 
-const DRAWER_TRANSITION_MS = 300;
+const drawerTransition = {
+  type: "tween" as const,
+  duration: 0.32,
+  ease: [0.4, 0, 0.2, 1] as [number, number, number, number],
+};
 
 function HamburgerIcon({ onDark }: { onDark: boolean }) {
   return (
@@ -63,8 +68,6 @@ function ChevronIcon() {
 
 export function NavMenu({ products, onDark = true }: NavMenuProps) {
   const [open, setOpen] = useState(false);
-  const [visible, setVisible] = useState(false);
-  const [active, setActive] = useState(false);
   const [mounted, setMounted] = useState(false);
 
   const close = useCallback(() => setOpen(false), []);
@@ -72,20 +75,6 @@ export function NavMenu({ products, onDark = true }: NavMenuProps) {
   useEffect(() => {
     setMounted(true);
   }, []);
-
-  useEffect(() => {
-    if (open) {
-      setVisible(true);
-      const frame = requestAnimationFrame(() => {
-        requestAnimationFrame(() => setActive(true));
-      });
-      return () => cancelAnimationFrame(frame);
-    }
-
-    setActive(false);
-    const timeout = window.setTimeout(() => setVisible(false), DRAWER_TRANSITION_MS);
-    return () => window.clearTimeout(timeout);
-  }, [open]);
 
   useEffect(() => {
     if (!open) return;
@@ -115,72 +104,77 @@ export function NavMenu({ products, onDark = true }: NavMenuProps) {
   }, [open, close]);
 
   const drawer =
-    mounted && visible
+    mounted
       ? createPortal(
-          <div className="fixed inset-0 z-50">
-            <button
-              type="button"
-              aria-label="Close menu"
-              className={cn(
-                "absolute inset-0 bg-black/45 transition-opacity duration-300 motion-reduce:transition-none",
-                active ? "opacity-100" : "opacity-0",
-              )}
-              onClick={close}
-            />
-
-            <nav
-              aria-label="Products"
-              className={cn(
-                "absolute right-0 top-0 flex h-full w-full max-w-[22rem] flex-col bg-white shadow-2xl",
-                "transition-transform duration-300 ease-out motion-reduce:transition-none",
-                active ? "translate-x-0" : "translate-x-full",
-              )}
-            >
-              <div className="flex items-center justify-between border-b border-primary/10 px-6 py-5">
-                <p className="font-display text-xl font-medium tracking-tight text-primary">
-                  Menu
-                </p>
-                <button
+          <AnimatePresence>
+            {open ? (
+              <div key="nav-drawer" className="fixed inset-0 z-50">
+                <motion.button
                   type="button"
-                  onClick={close}
                   aria-label="Close menu"
-                  className="flex size-10 items-center justify-center rounded-full text-primary transition-colors hover:bg-section-alt"
-                >
-                  <CloseIcon />
-                </button>
-              </div>
+                  className="absolute inset-0 bg-black/45"
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  exit={{ opacity: 0 }}
+                  transition={drawerTransition}
+                  onClick={close}
+                />
 
-              <div className="flex-1 overflow-y-auto px-4 py-4">
-                <ul className="space-y-1">
-                  {products.map((product) => (
-                    <li key={product.slug}>
-                      <Link
-                        href={`/products/${product.slug}`}
-                        onClick={close}
-                        className="flex items-center gap-4 rounded-2xl px-3 py-3 transition-colors hover:bg-section-alt"
-                      >
-                        <div className="relative size-14 shrink-0 overflow-hidden rounded-xl bg-section-alt">
-                          <Image
-                            src={product.image}
-                            alt=""
-                            fill
-                            className="object-cover"
-                            sizes="56px"
-                          />
-                        </div>
-                        <span className="flex-1 font-body text-base text-primary">
-                          {product.name}
-                        </span>
-                        <span className="shrink-0 text-primary/40">
-                          <ChevronIcon />
-                        </span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
+                <motion.nav
+                  aria-label="Products"
+                  className="absolute right-0 top-0 flex h-full w-full max-w-[22rem] flex-col bg-white shadow-2xl will-change-transform"
+                  initial={{ x: "100%" }}
+                  animate={{ x: 0 }}
+                  exit={{ x: "100%" }}
+                  transition={drawerTransition}
+                >
+                  <div className="flex items-center justify-between border-b border-primary/10 px-6 py-5">
+                    <p className="font-display text-xl font-medium tracking-tight text-primary">
+                      Menu
+                    </p>
+                    <button
+                      type="button"
+                      onClick={close}
+                      aria-label="Close menu"
+                      className="flex size-10 items-center justify-center rounded-full text-primary transition-colors hover:bg-section-alt"
+                    >
+                      <CloseIcon />
+                    </button>
+                  </div>
+
+                  <div className="flex-1 overflow-y-auto px-4 py-4">
+                    <ul className="space-y-1">
+                      {products.map((product) => (
+                        <li key={product.slug}>
+                          <Link
+                            href={`/products/${product.slug}`}
+                            onClick={close}
+                            className="flex items-center gap-4 rounded-2xl px-3 py-3 transition-colors hover:bg-section-alt"
+                          >
+                            <div className="relative size-14 shrink-0 overflow-hidden rounded-xl bg-section-alt">
+                              <Image
+                                src={product.image}
+                                alt=""
+                                fill
+                                className="object-cover"
+                                sizes="56px"
+                              />
+                            </div>
+                            <span className="flex-1 font-body text-base text-primary">
+                              {product.name}
+                            </span>
+                            <span className="shrink-0 text-primary/40">
+                              <ChevronIcon />
+                            </span>
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </motion.nav>
               </div>
-            </nav>
-          </div>,
+            ) : null}
+          </AnimatePresence>,
           document.body,
         )
       : null;
