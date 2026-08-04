@@ -3,9 +3,9 @@ import { PrivacyPolicyContent } from "@/components/policies/PrivacyPolicyContent
 import { PolicyLayout } from "@/components/layout/PolicyLayout";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | MARS",
+  title: "Privacy Policy | Okes",
   description:
-    "Privacy Policy for ForMars telehealth and wellness services.",
+    "Privacy Policy for Okes telehealth and wellness services.",
 };
 
 export default function PrivacyPage() {

@@ -3,9 +3,9 @@ import { TermsOfServiceContent } from "@/components/policies/TermsOfServiceConte
 import { PolicyLayout } from "@/components/layout/PolicyLayout";
 
 export const metadata: Metadata = {
-  title: "Terms of Service | MARS",
+  title: "Terms of Service | Okes",
   description:
-    "Terms of Service for ForMars telehealth and wellness services.",
+    "Terms of Service for Okes telehealth and wellness services.",
 };
 
 export default function TermsPage() {

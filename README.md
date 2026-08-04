@@ -1,4 +1,4 @@
-# MARS Marketing Site
+# Okes Marketing Site
 
 Next.js implementation of the **homepage alt softer V2** design from Figma.
 
@@ -27,6 +27,6 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Notes
 
-- Branding uses **MARS** throughout.
+- Branding uses **Okes** throughout.
 - CTA buttons are wired with no destinations yet.
 - Photography uses temporary Unsplash placeholders; replace with exported Figma assets in `public/images/`.

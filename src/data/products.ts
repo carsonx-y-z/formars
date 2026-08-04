@@ -51,7 +51,7 @@ export const products: Product[] = [
       {
         question: "Do you accept insurance for consultations or medications?",
         answer:
-          "MARS services are cash-pay. We do not bill commercial insurance, Medicare, or Medicaid for consultations or medications.",
+          "Okes services are cash-pay. We do not bill commercial insurance, Medicare, or Medicaid for consultations or medications.",
       },
       {
         question: "How does the telehealth consultation work?",
@@ -87,7 +87,7 @@ export const products: Product[] = [
       {
         question: "Do you accept insurance for consultations or medications?",
         answer:
-          "MARS services are cash-pay. We do not bill commercial insurance, Medicare, or Medicaid for consultations or medications.",
+          "Okes services are cash-pay. We do not bill commercial insurance, Medicare, or Medicaid for consultations or medications.",
       },
       {
         question: "How does the telehealth consultation work?",
@@ -123,7 +123,7 @@ export const products: Product[] = [
       {
         question: "Do you accept insurance for consultations or medications?",
         answer:
-          "MARS services are cash-pay. We do not bill commercial insurance, Medicare, or Medicaid for consultations or medications.",
+          "Okes services are cash-pay. We do not bill commercial insurance, Medicare, or Medicaid for consultations or medications.",
       },
       {
         question: "How does the telehealth consultation work?",
@@ -159,7 +159,7 @@ export const products: Product[] = [
       {
         question: "Do you accept insurance for consultations or medications?",
         answer:
-          "MARS services are cash-pay. We do not bill commercial insurance, Medicare, or Medicaid for consultations or medications.",
+          "Okes services are cash-pay. We do not bill commercial insurance, Medicare, or Medicaid for consultations or medications.",
       },
       {
         question: "How does the telehealth consultation work?",

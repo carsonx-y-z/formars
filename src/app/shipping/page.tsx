@@ -3,9 +3,9 @@ import { ShippingPolicyContent } from "@/components/policies/ShippingPolicyConte
 import { PolicyLayout } from "@/components/layout/PolicyLayout";
 
 export const metadata: Metadata = {
-  title: "Shipping & Delivery | MARS",
+  title: "Shipping & Delivery | Okes",
   description:
-    "Shipping and delivery information for ForMars telehealth orders.",
+    "Shipping and delivery information for Okes telehealth orders.",
 };
 
 export default function ShippingPage() {

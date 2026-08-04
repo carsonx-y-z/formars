@@ -1,13 +1,13 @@
 import { PolicySection } from "@/components/layout/PolicyLayout";
 
-const supportEmail = "support@formars.care";
+const supportEmail = "support@okes.care";
 
 export function ShippingPolicyContent() {
   return (
     <>
       <PolicySection id="purchase-options" title="1. Purchase & Shipment Options">
         <p>
-          Orders placed through ForMars LLC may be purchased as either a one-time
+          Orders placed through Okes LLC may be purchased as either a one-time
           shipment or a subscription plan, depending on the option selected at
           checkout. Subscription plans include recurring shipments, while one-time
           purchases include a single shipment only. All orders are subject to
@@ -37,7 +37,7 @@ export function ShippingPolicyContent() {
       </PolicySection>
 
       <PolicySection id="locations" title="4. Shipping Locations">
-        <p>ForMars LLC delivers to all 50 U.S. states.</p>
+        <p>Okes LLC delivers to all 50 U.S. states.</p>
         <p>We do not ship to:</p>
         <ul className="list-disc space-y-2 pl-6">
           <li>P.O. boxes</li>

@@ -44,7 +44,7 @@ export function SymptomsSection() {
                 <p className="font-body text-base font-light leading-5 text-primary/85">
                   After age 30, testosterone levels drop by about 1% to 2% every
                   year. You aren&apos;t lazy; you&apos;re just running on empty.
-                  MARS is here to refill the tank.
+                  Okes is here to refill the tank.
                 </p>
               </div>
               <Button variant="primary-dark" showDot>

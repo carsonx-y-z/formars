@@ -25,7 +25,7 @@ export function PrivacyPolicyContent() {
     <>
       <p>
         This Privacy Policy (&quot;Privacy Policy&quot;) describes the data
-        collection and protection practices of ForMars LLC (&quot;ForMars,&quot;
+        collection and protection practices of Okes LLC (&quot;Okes,&quot;
         &quot;we,&quot; &quot;our,&quot; or &quot;us&quot;). This Privacy Policy
         is incorporated into our Terms of Service. All capitalized terms used in
         this Privacy Policy but not defined herein have the meanings assigned to
@@ -49,9 +49,9 @@ export function PrivacyPolicyContent() {
       <p>
         This Privacy Policy applies to any information we collect or maintain
         about you, including (i) personal information that you provide to us;
-        and (ii) information collected through your use of ForMars and its
+        and (ii) information collected through your use of Okes and its
         Services. This Privacy Policy also explains the use of cookies and
-        similar technologies by ForMars.
+        similar technologies by Okes.
       </p>
 
       <p>
@@ -174,7 +174,7 @@ export function PrivacyPolicyContent() {
             through other methods.
           </p>
           <p>
-            When you first access the ForMars Services, you will be prompted to
+            When you first access the Okes Services, you will be prompted to
             accept, deny or modify your cookie choices through our Cookie
             Consent. You may update your preferences at any time by clicking
             &quot;Your Privacy Choices&quot; at the bottom of the site. Please
@@ -384,7 +384,7 @@ export function PrivacyPolicyContent() {
             The Services may integrate third-party advertising technologies (e.g.,
             ad networks and ad servers such as Facebook, Google Ad Words, TikTok,
             Criteo and others) that use cookies, pixels, and other technologies to
-            deliver relevant content and advertising for ForMars products on the
+            deliver relevant content and advertising for Okes products on the
             Services, as well as on other websites you visit and other applications
             you use. The ads may be based on various factors such as the content of
             the page you are visiting, information you enter such as your searches,
@@ -402,7 +402,7 @@ export function PrivacyPolicyContent() {
             other websites and mobile applications. We may also share customer
             information such as your email address with third-party advertising
             networks that use such information to better target advertising to you
-            regarding ForMars products and services, as well as other products and
+            regarding Okes products and services, as well as other products and
             services, as you browse the internet.
           </p>
           <p>
@@ -458,7 +458,7 @@ export function PrivacyPolicyContent() {
 
         <PolicySubsection title="Affiliates and Subsidiaries">
           <p>
-            We may share information we collect within ForMars to deliver products
+            We may share information we collect within Okes to deliver products
             and services to you, ensure a consistent level of service across our
             products and services, and enhance our products, services, and your
             customer experience.
@@ -500,12 +500,12 @@ export function PrivacyPolicyContent() {
         <PolicySubsection title="Joint Service Providers">
           <p>
             These are entities that jointly offer or provide services or products
-            with us through the ForMars platform. These entities collect and use
+            with us through the Okes platform. These entities collect and use
             data according to their own terms and privacy policies.
           </p>
         </PolicySubsection>
 
-        <PolicySubsection title="Protection of ForMars and Others">
+        <PolicySubsection title="Protection of Okes and Others">
           <p>
             By using the Services, you acknowledge and agree that we may access,
             keep and share the information we collect and maintain about you if
@@ -516,7 +516,7 @@ export function PrivacyPolicyContent() {
             investigation of potential violations thereof; (c) respond to claims
             that any content violates the rights of third parties; (d) respond to
             your requests for customer service; and/or (e) protect the rights,
-            property or personal safety of ForMars, its agents and affiliates, its
+            property or personal safety of Okes, its agents and affiliates, its
             users and/or the public. This includes exchanging information with
             other companies and organizations for fraud protection, and
             spam/malware prevention, and similar purposes.
@@ -543,7 +543,7 @@ export function PrivacyPolicyContent() {
             publicly is not confidential, and we may use it for any purpose
             (including in testimonials or other marketing materials). For example,
             if you submit a product review on one of our Websites, we may display
-            your review (along with the name provided, if any) on other ForMars
+            your review (along with the name provided, if any) on other Okes
             Websites and on third-party websites. Any information you post openly
             in these ways will be available to the users you shared it with and
             potentially the public at large, and may be accessible through
@@ -589,10 +589,10 @@ export function PrivacyPolicyContent() {
           You may request that we update or delete your personal information by
           sending us an email at{" "}
           <a
-            href="mailto:legal@formars.care"
+            href="mailto:legal@okes.care"
             className="text-primary underline underline-offset-4"
           >
-            legal@formars.care
+            legal@okes.care
           </a>
           . We will use commercially reasonable efforts to correct or delete your
           information. Please see &quot;Your Rights&quot; below for more about your
@@ -608,10 +608,10 @@ export function PrivacyPolicyContent() {
             particular communication (such as a text message) or by sending an
             email with your communication preferences to{" "}
             <a
-              href="mailto:legal@formars.care"
+              href="mailto:legal@okes.care"
               className="text-primary underline underline-offset-4"
             >
-              legal@formars.care
+              legal@okes.care
             </a>
             .
           </p>
@@ -677,10 +677,10 @@ export function PrivacyPolicyContent() {
             your legal rights under applicable law, or would like to exercise those
             rights, please email us at{" "}
             <a
-              href="mailto:legal@formars.care"
+              href="mailto:legal@okes.care"
               className="text-primary underline underline-offset-4"
             >
-              legal@formars.care
+              legal@okes.care
             </a>
             . Please be sure to include your name, address (including the state
             where you reside), and email address so we can respond to your request
@@ -691,10 +691,10 @@ export function PrivacyPolicyContent() {
             right to appeal such determination. To appeal, please submit your
             request with the subject line &quot;Data Rights APPEAL&quot; to{" "}
             <a
-              href="mailto:legal@formars.care"
+              href="mailto:legal@okes.care"
               className="text-primary underline underline-offset-4"
             >
-              legal@formars.care
+              legal@okes.care
             </a>
             , along with the original determination and reason for appeal. We will
             comply with the laws of your state of residence when processing and
@@ -726,7 +726,7 @@ export function PrivacyPolicyContent() {
 
       <PolicySection id="protection" title="How We Protect Your Information">
         <p>
-          ForMars takes a variety of technical and organizational security measures
+          Okes takes a variety of technical and organizational security measures
           to protect your information against accidental or unlawful destruction or
           accidental loss, alteration, unauthorized disclosure or access. However,
           no method of transmission over the Internet, and no means of electronic or
@@ -747,10 +747,10 @@ export function PrivacyPolicyContent() {
           as practicable. If you believe someone under the age of 13 has provided us
           with personal information, please email{" "}
           <a
-            href="mailto:legal@formars.care"
+            href="mailto:legal@okes.care"
             className="text-primary underline underline-offset-4"
           >
-            legal@formars.care
+            legal@okes.care
           </a>
           .
         </p>
@@ -812,10 +812,10 @@ export function PrivacyPolicyContent() {
           according to the state law where you reside, please contact our privacy
           officer at{" "}
           <a
-            href="mailto:legal@formars.care"
+            href="mailto:legal@okes.care"
             className="text-primary underline underline-offset-4"
           >
-            legal@formars.care
+            legal@okes.care
           </a>
           . Please be sure to include your name, address (including the state where
           you reside), and email address so we can respond to your request in the

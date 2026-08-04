@@ -18,11 +18,11 @@ export async function generateMetadata({
   const product = getProductBySlug(slug);
 
   if (!product) {
-    return { title: "Product Not Found | MARS" };
+    return { title: "Product Not Found | Okes" };
   }
 
   return {
-    title: `${product.title} | MARS`,
+    title: `${product.title} | Okes`,
     description: product.description,
   };
 }

@@ -12,7 +12,7 @@ const tocItems = [
   { id: "registration", label: "Registration and Account Creation" },
   { id: "privacy", label: "Privacy" },
   { id: "ownership", label: "Ownership and License to Use the Services" },
-  { id: "user-content", label: "User Content and ForMars's License to Use Such Content" },
+  { id: "user-content", label: "User Content and Okes's License to Use Such Content" },
   { id: "copyright", label: "Copyright Notices" },
   { id: "restrictions", label: "Restrictions on Use" },
   { id: "disclaimer", label: "Disclaimer of Warranties" },
@@ -34,11 +34,11 @@ export function TermsOfServiceContent() {
     <>
       <PolicyWarning>
         <p>
-          AMONG OTHER ACTIVITIES, FORMARS&apos;S SERVICES ENABLE COORDINATION AND
+          AMONG OTHER ACTIVITIES, OKES&apos;S SERVICES ENABLE COORDINATION AND
           COMMUNICATION WITH A LICENSED HEALTH CARE PROVIDER. IT DOES NOT REPLACE
           YOUR RELATIONSHIP WITH ANY PHYSICIAN NOR IS ANY PHYSICIAN-PATIENT
-          RELATIONSHIP CREATED BETWEEN YOU AND FORMARS OR ANY EMPLOYEE,
-          CONTRACTOR, OR OTHER REPRESENTATIVE OF FORMARS. FORMARS DOES NOT
+          RELATIONSHIP CREATED BETWEEN YOU AND OKES OR ANY EMPLOYEE,
+          CONTRACTOR, OR OTHER REPRESENTATIVE OF OKES. OKES DOES NOT
           PROVIDE MEDICAL SERVICES. MEDICAL SERVICES ARE PROVIDED THROUGH A
           CONTRACTED NETWORK OF PHYSICIANS LICENSED IN THE STATE WHERE YOU
           RESIDE.
@@ -49,7 +49,7 @@ export function TermsOfServiceContent() {
           HEALTH CRISIS, CALL YOUR DOCTOR OR 911 IMMEDIATELY. DO NOT ACCESS THE
           SERVICES FOR EMERGENCY OR CRISIS CARE. DO NOT IGNORE OR DELAY OBTAINING
           PROFESSIONAL MEDICAL ADVICE BECAUSE OF INFORMATION ACCESSED THROUGH THE
-          SERVICES. FORMARS IS NOT RESPONSIBLE FOR ANY ACTIONS OR INACTIONS OF
+          SERVICES. OKES IS NOT RESPONSIBLE FOR ANY ACTIONS OR INACTIONS OF
           ANY USER.
         </p>
       </PolicyWarning>
@@ -74,9 +74,9 @@ export function TermsOfServiceContent() {
           Introduction
         </h2>
         <p>
-          ForMars LLC (collectively, &quot;ForMars&quot;) owns and operates the
-          website located at www.formars.care (the &quot;Website&quot;). We refer
-          to the Website and other services provided by ForMars together herein
+          Okes LLC (collectively, &quot;Okes&quot;) owns and operates the
+          website located at www.okes.care (the &quot;Website&quot;). We refer
+          to the Website and other services provided by Okes together herein
           as the &quot;Services.&quot; In these Terms of Service, the terms
           &quot;you&quot; and &quot;yours&quot; refer to the person using the
           Services.
@@ -103,11 +103,11 @@ export function TermsOfServiceContent() {
         </p>
         <p>THE TERMS OF SERVICE ARE SUBJECT TO CHANGE AS PROVIDED HEREIN.</p>
         <p>
-          AMONG OTHER ACTIVITIES, FORMARS&apos;S SERVICES ENABLE COORDINATION AND
+          AMONG OTHER ACTIVITIES, OKES&apos;S SERVICES ENABLE COORDINATION AND
           COMMUNICATION WITH A LICENSED HEALTH CARE PROVIDER. IT DOES NOT
           REPLACE YOUR RELATIONSHIP WITH ANY PHYSICIAN NOR IS ANY
-          PHYSICIAN-PATIENT RELATIONSHIP CREATED BETWEEN YOU AND FORMARS OR ANY
-          EMPLOYEE, CONTRACTOR, OR OTHER REPRESENTATIVE OF FORMARS. FORMARS DOES
+          PHYSICIAN-PATIENT RELATIONSHIP CREATED BETWEEN YOU AND OKES OR ANY
+          EMPLOYEE, CONTRACTOR, OR OTHER REPRESENTATIVE OF OKES. OKES DOES
           NOT PROVIDE MEDICAL SERVICES. MEDICAL SERVICES ARE PROVIDED THROUGH A
           CONTRACTED NETWORK OF HEALTH CARE PROVIDERS LICENSED IN THE STATE
           WHERE YOU RESIDE.
@@ -118,7 +118,7 @@ export function TermsOfServiceContent() {
           HEALTH CRISIS, CALL YOUR DOCTOR OR 911 IMMEDIATELY. DO NOT ACCESS THE
           SERVICES FOR EMERGENCY OR CRISIS CARE. DO NOT IGNORE OR DELAY OBTAINING
           PROFESSIONAL MEDICAL ADVICE BECAUSE OF INFORMATION ACCESSED THROUGH THE
-          SERVICES. FORMARS IS NOT RESPONSIBLE FOR ANY ACTIONS OR INACTIONS OF
+          SERVICES. OKES IS NOT RESPONSIBLE FOR ANY ACTIONS OR INACTIONS OF
           ANY USER.
         </p>
       </section>
@@ -140,20 +140,20 @@ export function TermsOfServiceContent() {
             ]}
           />
           <p>
-            The ForMars Services should not be considered medical treatment. You
+            The Okes Services should not be considered medical treatment. You
             should always talk to an appropriately qualified health care
             professional for final diagnosis and treatment, including information
             regarding which medications or treatment may be appropriate for you.
             NONE OF THE CONTENT ON THE SERVICES REPRESENTS OR WARRANTS THAT ANY
             PARTICULAR MEDICATION OR TREATMENT IS SAFE, APPROPRIATE, OR EFFECTIVE
-            FOR YOU. ForMars does not recommend or endorse any specific tests,
+            FOR YOU. Okes does not recommend or endorse any specific tests,
             providers, medications, products, or procedures.
           </p>
         </PolicySubsection>
 
         <PolicySubsection title="Availability">
           <p>
-            ForMars is based in the United States. We provide the Services for
+            Okes is based in the United States. We provide the Services for
             use only by persons located in the United States. We make no claims
             or representations that the Services or any material included in the
             Services are accessible or appropriate outside of the United States.
@@ -183,7 +183,7 @@ export function TermsOfServiceContent() {
               "You are age 18 or over, or if you are accessing the Services in violation of the Eligibility requirement related to age, you otherwise have the express consent of your parent or legal guardian. Note, however, that some Services may only be available to individuals over the age of 21, and in such circumstances, you will be notified of this requirement.",
               "You are located in a state where we operate (depending on the type of Services).",
               "You agree to be legally bound by and comply with these Terms of Service.",
-              "You understand and agree that satisfying the above requirements does not guarantee that you will receive Services. In addition to the above requirements, ForMars and certain affiliated professional entities reserve the right to change or include new requirements as deemed appropriate in their sole discretion without providing prior notice to you.",
+              "You understand and agree that satisfying the above requirements does not guarantee that you will receive Services. In addition to the above requirements, Okes and certain affiliated professional entities reserve the right to change or include new requirements as deemed appropriate in their sole discretion without providing prior notice to you.",
             ]}
           />
           <p>
@@ -224,7 +224,7 @@ export function TermsOfServiceContent() {
             corruption or unlawful access.
           </p>
           <p>
-            By accepting the Terms of Service, you agree and consent to ForMars,
+            By accepting the Terms of Service, you agree and consent to Okes,
             the Provider, and any other health care organization(s) or
             provider(s) with whom we contract to provide the Services to you
             sending you disclosures, notices, messages, reports, and other
@@ -255,10 +255,10 @@ export function TermsOfServiceContent() {
           </p>
         </PolicySubsection>
 
-        <PolicySubsection title="Your Relationship with ForMars">
+        <PolicySubsection title="Your Relationship with Okes">
           <p>
-            ForMars does not provide any medical services, including via the
-            Services. Rather, ForMars provides a technology platform for you to
+            Okes does not provide any medical services, including via the
+            Services. Rather, Okes provides a technology platform for you to
             access a Provider who is employed or contracted with a network of
             physician practices and obtain access to additional information, which
             you may or may not choose to utilize in planning your health care and
@@ -270,7 +270,7 @@ export function TermsOfServiceContent() {
             provider. You understand that by coordinating and consulting with an
             affiliated physician practice or its health care providers through the
             Services, you are not entering into a physician-patient relationship
-            with ForMars.
+            with Okes.
           </p>
           <p>
             Except for specific communications received from your Provider, none of
@@ -278,31 +278,31 @@ export function TermsOfServiceContent() {
             medical advice.
           </p>
           <p>
-            ForMars does not make any representations or warranties about the
+            Okes does not make any representations or warranties about the
             training or skill of any Providers. You are ultimately responsible for
             choosing whether to seek treatment from a Provider through the
-            Services. ForMars takes certain limited steps to verify Providers hold
+            Services. Okes takes certain limited steps to verify Providers hold
             certain licenses, certifications, or registrations required by law.
-            ForMars may exclude a Provider, at ForMars&apos;s sole discretion, if
-            ForMars believes a Provider has engaged in inappropriate conduct,
+            Okes may exclude a Provider, at Okes&apos;s sole discretion, if
+            Okes believes a Provider has engaged in inappropriate conduct,
             misused the Services, or for any other reason whatsoever.
           </p>
           <p>
             You hereby certify that you are physically located in the State you
             have entered as your current location on the Services. You acknowledge
             that your ability to access and use the Services is conditioned upon
-            the truthfulness of this certification and that ForMars and the
+            the truthfulness of this certification and that Okes and the
             Providers and Pharmacy Network you access through the Services are
             relying upon this certification in order to interact with you. In the
             event that your certification is inaccurate, you agree to indemnify
-            ForMars and the Providers and Pharmacy Network you interact with from
+            Okes and the Providers and Pharmacy Network you interact with from
             any resulting damages, costs, or claims.
           </p>
         </PolicySubsection>
 
         <PolicySubsection title="No Insurance Accepted; Notice of Your Financial Responsibility">
           <p>
-            ForMars and the Providers do not accept commercial health insurance
+            Okes and the Providers do not accept commercial health insurance
             plans, are not in-network with any commercial health insurance plans,
             and are not enrolled with federal or state health care programs, such
             as Medicare and Medicaid. By choosing to use the Services, you are
@@ -313,7 +313,7 @@ export function TermsOfServiceContent() {
           </p>
           <p>
             If you are a federal health program beneficiary, you agree that
-            neither you, ForMars, the Provider, or any of the health care
+            neither you, Okes, the Provider, or any of the health care
             organization(s) or provider(s) with whom we partner to provide health
             care and pharmacy services to you will submit a claim for
             reimbursement to any federal or state healthcare program for the costs
@@ -331,8 +331,8 @@ export function TermsOfServiceContent() {
           certain parts of the Services. If you create an account, you agree to
           provide information that is accurate, complete, and correct, and to
           accurately maintain and update any information about yourself that you
-          have provided to ForMars. If you do not maintain such information, or
-          ForMars has reasonable grounds to suspect as much, ForMars has the
+          have provided to Okes. If you do not maintain such information, or
+          Okes has reasonable grounds to suspect as much, Okes has the
           right to suspend or terminate your account and your use of the Services.
         </p>
         <p>
@@ -340,9 +340,9 @@ export function TermsOfServiceContent() {
           from your account at the end of each session. You are responsible for all
           activities that occur under your account and for maintaining the
           confidentiality of your password. You also agree to immediately notify
-          ForMars of any unauthorized use of your username, password, or any other
+          Okes of any unauthorized use of your username, password, or any other
           breach of security that you become aware of involving or relating to the
-          Services by emailing ForMars at legal@formars.care. ForMars may take any
+          Services by emailing Okes at legal@okes.care. Okes may take any
           and all actions it deems necessary or reasonable to maintain the
           security of the Services.
         </p>
@@ -350,7 +350,7 @@ export function TermsOfServiceContent() {
           You are responsible for changing your password promptly if you think it
           has been compromised. You may not transfer or share your password with
           anyone, or create more than one account. You may not use anyone
-          else&apos;s account at any time. ForMars explicitly disclaims liability
+          else&apos;s account at any time. Okes explicitly disclaims liability
           for any and all losses and damages arising from your failure to comply
           with this section.
         </p>
@@ -358,7 +358,7 @@ export function TermsOfServiceContent() {
 
       <PolicySection id="privacy" title="Privacy">
         <p>
-          ForMars understands the importance of confidentiality and privacy
+          Okes understands the importance of confidentiality and privacy
           regarding your health information. Please see our Privacy Policy for
           information about how we collect and use your information. The Privacy
           Policy is hereby incorporated into these Terms of Service by reference
@@ -369,7 +369,7 @@ export function TermsOfServiceContent() {
       <PolicySection id="ownership" title="Ownership and License to Use the Services">
         <PolicySubsection title="Ownership">
           <p>
-            As between ForMars and you, ForMars is the sole and exclusive owner of
+            As between Okes and you, Okes is the sole and exclusive owner of
             all right, title, and interest in and to the Services and their
             content, features, and functionality (including, without limitation,
             all information, software, text, displays, images, video, audio,
@@ -379,10 +379,10 @@ export function TermsOfServiceContent() {
             works of, publicly display, publicly perform, republish, download,
             store, transmit, sell, or participate in any sale of, or exploit in
             any way, in whole or in part, any of the Services or Services Content
-            except as permitted by these Terms of Service or otherwise by ForMars
+            except as permitted by these Terms of Service or otherwise by Okes
             expressly in writing. Any copy, modification, revision, enhancement,
             adaptation, translation, or derivative work of the Services or Services
-            Content shall be owned solely and exclusively by ForMars or its
+            Content shall be owned solely and exclusively by Okes or its
             licensors, including all intellectual property rights therein. You may
             not access or use for any commercial purposes any part of the Services
             or Services Content.
@@ -390,9 +390,9 @@ export function TermsOfServiceContent() {
           <p>
             Certain names, logos, and other materials displayed in and through
             the Services may constitute trademarks, trade names, service marks, or
-            logos (&quot;Marks&quot;) of ForMars or its affiliates. You are not
+            logos (&quot;Marks&quot;) of Okes or its affiliates. You are not
             authorized to use any such Marks without the express written
-            permission of ForMars. Ownership of all such Marks and the goodwill
+            permission of Okes. Ownership of all such Marks and the goodwill
             associated therewith remains with us or our affiliates.
           </p>
         </PolicySubsection>
@@ -406,12 +406,12 @@ export function TermsOfServiceContent() {
             and only as permitted under these Terms of Service and the Privacy
             Policy. No other right, title, or interest in or to the Services or
             Services Content is transferred to you, and all rights not expressly
-            granted are reserved by ForMars or its licensors.
+            granted are reserved by Okes or its licensors.
           </p>
         </PolicySubsection>
       </PolicySection>
 
-      <PolicySection id="user-content" title="User Content and ForMars's License to Use Such Content">
+      <PolicySection id="user-content" title="User Content and Okes's License to Use Such Content">
         <p>
           Except as provided in our Privacy Policy, or information governed by
           applicable federal and state-specific privacy laws and regulations, you
@@ -420,18 +420,18 @@ export function TermsOfServiceContent() {
           including, but not limited to, data, questions, comments, forum
           communications, or suggestions/feedback, will be treated as
           non-confidential and non-proprietary and will become the property of
-          ForMars and/or (i) the affiliated physician practices, or (ii) individual
+          Okes and/or (i) the affiliated physician practices, or (ii) individual
           health providers utilizing the Services (&quot;User Content&quot;).
         </p>
         <p>
           Except as provided in our Privacy Policy or subject to any applicable
-          laws, User Content may be used by ForMars for any purpose, including,
+          laws, User Content may be used by Okes for any purpose, including,
           without limitation, reproduction, solicitation, disclosure,
-          transmission, publication, broadcast, and posting, and ForMars shall be
+          transmission, publication, broadcast, and posting, and Okes shall be
           free to use such User Content for any purpose whatsoever, including,
           without limitation, developing and marketing products using such
           information, without any compensation owed to you. You hereby grant
-          ForMars, our service providers, our successors and assigns, our
+          Okes, our service providers, our successors and assigns, our
           affiliated health care providers, and their affiliated physician
           practices, the fully transferable and sublicensable right and license
           to use, reproduce, modify, analyze, perform, display, distribute, and
@@ -440,7 +440,7 @@ export function TermsOfServiceContent() {
           marketing Services to you; conducting research or analyses of such
           data; and designing, developing, implementing, modifying, and/or
           improving new, current, or future features, products, and services of
-          ForMars using such data.
+          Okes using such data.
         </p>
         <p>
           You understand that any User Content you publish in public forums will be
@@ -448,7 +448,7 @@ export function TermsOfServiceContent() {
           public at large.
         </p>
         <p>
-          WITHOUT LIMITATION OF THE FOREGOING, FORMARS DOES NOT ASSUME
+          WITHOUT LIMITATION OF THE FOREGOING, OKES DOES NOT ASSUME
           RESPONSIBILITY OR LIABILITY FOR THE USER CONTENT FOUND IN ANY PUBLIC
           FORUM, NOR FOR ANY CLAIMS, DAMAGES, OR LOSSES RESULTING FROM ANY USE OF
           ANY PUBLIC FORUM OR THE USER CONTENT CONTAINED THEREIN.
@@ -467,31 +467,38 @@ export function TermsOfServiceContent() {
             "To enforce these Terms of Service, our Privacy Policy, or other contracts with you, including investigation of potential violations thereof.",
             "To respond to claims that any content violates the rights of third parties.",
             "To respond to your requests for customer service.",
-            "To protect the rights, property, or personal safety of ForMars, its agents and affiliates, its users, and the public. This includes exchanging information with other companies and organizations for fraud protection, and spam/malware prevention, and similar purposes.",
+            "To protect the rights, property, or personal safety of Okes, its agents and affiliates, its users, and the public. This includes exchanging information with other companies and organizations for fraud protection, and spam/malware prevention, and similar purposes.",
           ]}
         />
       </PolicySection>
 
       <PolicySection id="copyright" title="Copyright Notices">
         <p>
-          ForMars reserves the right to remove any content or any other material
+          Okes reserves the right to remove any content or any other material
           or information available on or through our Services, at any time, for
-          any reason. ForMars otherwise complies with the provisions of the Digital
+          any reason. Okes otherwise complies with the provisions of the Digital
           Millennium Copyright Act (&quot;DMCA&quot;) applicable to Internet
           service providers (17 U.S.C. § 512, as amended), and responds to clear
           notices of alleged copyright infringement. This section describes the
           procedure that should be followed to file a notification of alleged
-          copyright infringement with ForMars.
+          copyright infringement with Okes.
         </p>
         <PolicySubsection title="Notification of Claimed Copyright Infringement">
           <p>
             If you have objections to copyrighted content or material made
             available on or through our Services, you may submit a notification
-            to our Designated Agent at the following address: 1007 N Orange St.,
-            4th Fl, Ste 2985, Wilmington, DE 19801
+            to our Designated Agent at the following address: Okes, 2695 N
+            Military Trl Ste 22-1007, West Palm Beach, FL 33409, or by email to{" "}
+            <a
+              href="mailto:legal@okes.care"
+              className="text-primary underline underline-offset-4"
+            >
+              legal@okes.care
+            </a>
+            .
           </p>
           <p>
-            Any notification to ForMars under 17 U.S.C. § 512(c) alleging
+            Any notification to Okes under 17 U.S.C. § 512(c) alleging
             copyright infringement must include all of the following information:
           </p>
           <PolicyList
@@ -499,7 +506,7 @@ export function TermsOfServiceContent() {
               "An electronic or physical signature of the person authorized to act on behalf of the owner of the exclusive right being infringed.",
               "An identification of the copyrighted work or other intellectual property that you claim has been infringed or, if multiple copyrighted works are covered by a single notification, a representative list of such works.",
               "An identification of the content or material that you claim is infringing and where it is located on our Services.",
-              "Information sufficient for ForMars to contact you, such as your address, telephone number, and/or email address.",
+              "Information sufficient for Okes to contact you, such as your address, telephone number, and/or email address.",
               "A statement by you that you have a good-faith belief that the use of the content or material of which you are complaining is not authorized by the copyright owner, its agent, or the law.",
               "A signed statement by you that the above information in your notice is accurate and that, under penalty of perjury, you are the copyright owner or authorized to act on the copyright owner's behalf.",
             ]}
@@ -521,17 +528,17 @@ export function TermsOfServiceContent() {
             "Access or use the Services in any manner or for any purpose that infringes, misappropriates, or otherwise violates any intellectual property right or other right of any third party.",
             "Use any robot, spider, scraper, or other automated means to access the Services for any purpose without our express prior written permission or bypass our robot exclusion headers or other measures we may use to prevent or restrict access to the Services.",
             "License, sublicense, sell, resell, transfer, assign, distribute, or otherwise commercially exploit or make available to any third party the Services, Service Content, or User Content other than as expressly permitted herein.",
-            "Create or develop competing products or services or for any other purpose that is to ForMars's detriment or commercial disadvantage.",
+            "Create or develop competing products or services or for any other purpose that is to Okes's detriment or commercial disadvantage.",
             "Damage, destroy, disrupt, disable, impair, overburden, interfere with, or otherwise impede or harm in any manner the Services, Service Content, or User Content, in whole or in part.",
             "Use framing techniques to enclose any trademark, logo, or the Services without our express prior written consent.",
             "Post, transmit, or otherwise disseminate any content that, as we determine at our sole discretion, is unlawful, harmful, harassing, fraudulent, threatening, abusive, libelous, defamatory, vulgar, obscene, hateful, violent, demeaning, intimidating, discriminatory, or racially, ethnically, or otherwise objectionable, or infringes our or any third party's intellectual property or other rights.",
             "Harm, harass, threaten, abuse, defame, demean, discriminate against, or intimidate any affiliated health care provider who provides health care services related to the Services, as we determine in our sole discretion.",
             "Disrupt, interfere with, violate the security of, or attempt to gain unauthorized access to the Services or any computer network.",
-            "Bypass, breach, avoid, remove, deactivate, impair, descramble, or otherwise circumvent any security device, protection, or technological measure implemented by ForMars or any of our service providers to protect the Services.",
+            "Bypass, breach, avoid, remove, deactivate, impair, descramble, or otherwise circumvent any security device, protection, or technological measure implemented by Okes or any of our service providers to protect the Services.",
             "Remove, delete, alter, or obscure any trademarks, specifications, warranties, or disclaimers, or any copyright, trademark, patent, or other intellectual property or proprietary rights notices from the Services or any Service Content or User Content.",
             "Use any manual process or automated device to monitor or copy any content made available on or through the Services for any unauthorized purpose except as permitted herein.",
             "Transmit, or procure the sending of, any advertising or promotional material without our prior written consent, including any \"junk mail\", \"chain letter\" or \"spam\" or any other similar solicitation.",
-            "Copy, duplicate, download, store in a retrieval system, publish, transmit, or otherwise reproduce, transfer, distribute, store, disseminate, aggregate, use as a component of or as the basis for a database or otherwise use in any form or by any means any data, text, reports, or other materials related to ForMars or third-party content from the Services.",
+            "Copy, duplicate, download, store in a retrieval system, publish, transmit, or otherwise reproduce, transfer, distribute, store, disseminate, aggregate, use as a component of or as the basis for a database or otherwise use in any form or by any means any data, text, reports, or other materials related to Okes or third-party content from the Services.",
             "Otherwise use the Services in any manner that exceeds the scope of use granted herein.",
             "Encourage or enable any other individual to do any of the foregoing.",
           ]}
@@ -542,7 +549,7 @@ export function TermsOfServiceContent() {
         <p>
           YOU EXPRESSLY AGREE THAT USE OF THE SERVICES IS AT YOUR SOLE RISK. YOU
           ACKNOWLEDGE AND AGREE THAT THE SERVICES ARE PROVIDED ON AN &quot;AS
-          IS&quot; AND &quot;AS AVAILABLE&quot; BASIS. FORMARS AND ITS AFFILIATES
+          IS&quot; AND &quot;AS AVAILABLE&quot; BASIS. OKES AND ITS AFFILIATES
           AND THEIR RESPECTIVE OFFICERS, DIRECTORS, MANAGERS, PARTNERS, MEMBERS,
           EMPLOYEES, AND AGENTS (COLLECTIVELY &quot;RELATED PERSONS&quot;) MAKE NO
           REPRESENTATIONS OR WARRANTIES AND EXPRESSLY DISCLAIM ANY AND ALL
@@ -557,7 +564,7 @@ export function TermsOfServiceContent() {
           THE SERVICES WILL NOT INFRINGE THE RIGHTS OF THIRD PARTIES.
         </p>
         <p>
-          FORMARS MAKES NO GUARANTEES, REPRESENTATIONS OR WARRANTIES, WHETHER
+          OKES MAKES NO GUARANTEES, REPRESENTATIONS OR WARRANTIES, WHETHER
           EXPRESSED OR IMPLIED, WITH RESPECT TO PROFESSIONAL QUALIFICATIONS,
           EXPERTISE, QUALITY OF WORK, PRICE OR COST INFORMATION, OR ANY OTHER
           CONTENT AVAILABLE THROUGH THE SERVICES. FURTHERMORE, WE DO NOT IN ANY
@@ -569,15 +576,15 @@ export function TermsOfServiceContent() {
           FROM A QUALIFIED HEALTHCARE PROVIDER, UNDER ANY CIRCUMSTANCE.
         </p>
         <p>
-          TO THE FULLEST EXTENT OF APPLICABLE LAW, NEITHER FORMARS NOR ITS
+          TO THE FULLEST EXTENT OF APPLICABLE LAW, NEITHER OKES NOR ITS
           RELATED PERSONS WILL BE LIABLE FOR ANY LOSS OR DAMAGE CAUSED BY YOUR
           RELIANCE ON INFORMATION OBTAINED THROUGH THE SERVICES. IT IS YOUR
           RESPONSIBILITY TO EVALUATE THE ACCURACY, COMPLETENESS, TIMELINESS,
           RELIABILITY, OR USEFULNESS OF THE SERVICES, SERVICES CONTENT, AND USER
-          CONTENT. FURTHERMORE, FORMARS DOES NOT GUARANTEE THAT THE SERVICES WILL
+          CONTENT. FURTHERMORE, OKES DOES NOT GUARANTEE THAT THE SERVICES WILL
           BE UNINTERRUPTED, OR FREE FROM ERROR, DEFECT, LOSS, DELAY IN OPERATION,
           CORRUPTION, CYBER ATTACK, VIRUSES, INTERFERENCE, HACKING, MALWARE, OR
-          OTHER SECURITY INTRUSION, AND FORMARS DISCLAIMS ANY LIABILITY RELATING
+          OTHER SECURITY INTRUSION, AND OKES DISCLAIMS ANY LIABILITY RELATING
           THERETO.
         </p>
         <p>
@@ -593,7 +600,7 @@ export function TermsOfServiceContent() {
       <PolicySection id="limitation" title="Limitation of Liability">
         <p>
           YOU UNDERSTAND THAT TO THE EXTENT PERMITTED UNDER APPLICABLE LAW AND
-          EXCEPT AS SET FORTH IN THIS SECTION, IN NO EVENT WILL FORMARS, ITS
+          EXCEPT AS SET FORTH IN THIS SECTION, IN NO EVENT WILL OKES, ITS
           RELATED PERSONS, OR LICENSORS BE LIABLE TO YOU OR TO ANY PARTY FOR ANY
           CLAIMS, LIABILITIES, LOSSES, COSTS, OR DAMAGES UNDER ANY LEGAL OR
           EQUITABLE THEORY, WHETHER IN TORT (INCLUDING NEGLIGENCE AND STRICT
@@ -607,8 +614,8 @@ export function TermsOfServiceContent() {
           OR IN CONNECTION WITH ANY ACCESS, USE OF (OR INABILITY TO USE) THE
           SERVICES OR ANY SERVICES CONTENT, OR OTHER INTANGIBLE LOSSES ARISING
           OUT OF OR RELATED TO YOUR USE OF THE SERVICES. THIS IS TRUE EVEN IF
-          FORMARS OR RELATED PERSONS HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH
-          DAMAGES OR LOSSES. IN NO EVENT SHALL FORMARS OR ITS RELATED PERSONS&apos;
+          OKES OR RELATED PERSONS HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH
+          DAMAGES OR LOSSES. IN NO EVENT SHALL OKES OR ITS RELATED PERSONS&apos;
           TOTAL LIABILITY TO YOU FOR ALL DAMAGES, LOSSES, AND CAUSES OF ACTION
           (WHETHER IN CONTRACT, TORT (INCLUDING, BUT NOT LIMITED TO, NEGLIGENCE),
           OR OTHERWISE) EXCEED IN THE AGGREGATE, THE GREATER OF (I) ONE HUNDRED
@@ -636,7 +643,7 @@ export function TermsOfServiceContent() {
 
       <PolicySection id="indemnification" title="Indemnification">
         <p>
-          You agree to indemnify, defend, and hold harmless ForMars, its
+          You agree to indemnify, defend, and hold harmless Okes, its
           affiliates, its subsidiaries, and all of their directors, officers,
           employees, contractors, licensors, suppliers, representatives,
           proprietors, partners, shareholders, principals, agents, predecessors,
@@ -677,13 +684,13 @@ export function TermsOfServiceContent() {
           access to the Services.
         </p>
         <p>
-          No agency relationship is created between ForMars and any user or third
+          No agency relationship is created between Okes and any user or third
           party. As such, we will not be involved in resolving any disputes
           between any user and another user or third party relating to or arising
           out of any transaction between such parties. We urge users and third
           parties to cooperate with one another to resolve any such disputes. In
           the event that you have a dispute with one or more other users or third
-          parties through your use of the Services, you release ForMars, its
+          parties through your use of the Services, you release Okes, its
           officers, employees, agents, and successors from claims, demands, and
           damages of every kind or nature, known or unknown, suspected or
           unsuspected, disclosed or undisclosed, arising out of or in any way
@@ -693,7 +700,7 @@ export function TermsOfServiceContent() {
 
       <PolicySection id="changes" title="Changes to the Terms of Service and the Services">
         <p>
-          The Services are continually under development, and ForMars reserves
+          The Services are continually under development, and Okes reserves
           the right to review or remove any part of these Terms of Service in its
           sole discretion at any time and without prior notice to you. You should
           check the Terms of Service from time to time when you use the Services
@@ -709,7 +716,7 @@ export function TermsOfServiceContent() {
         <PolicyList
           items={[
             "All or any part of the Services may not be accessible at any time, for any period, or for any reason.",
-            "ForMars will not be liable if for any reason all or any part of the Services are unavailable at any time or for any period. ForMars reserves the right at any time and for any reason to modify, or temporarily or permanently discontinue, the Services or any portion thereof, with or without notice. You agree that ForMars shall not be liable to you or to any third party for any modification, suspension, or discontinuance of the Services.",
+            "Okes will not be liable if for any reason all or any part of the Services are unavailable at any time or for any period. Okes reserves the right at any time and for any reason to modify, or temporarily or permanently discontinue, the Services or any portion thereof, with or without notice. You agree that Okes shall not be liable to you or to any third party for any modification, suspension, or discontinuance of the Services.",
           ]}
         />
       </PolicySection>
@@ -731,17 +738,17 @@ export function TermsOfServiceContent() {
           receive health care services and pharmacy services, including any fees
           charged by the health care organization(s) or provider(s) that provide
           services to you in connection with the Services. Your payments to
-          ForMars may include fees charged by health care organization(s) or
+          Okes may include fees charged by health care organization(s) or
           provider(s) for health care services and/or pharmacy services, which
-          ForMars collects on their behalf. Any health care services or pharmacy
+          Okes collects on their behalf. Any health care services or pharmacy
           services not provided by us, a Provider, or the Pharmacy Network, or
           otherwise made available through the Services are not included in the
-          payments collected by ForMars and you may be separately charged by the
+          payments collected by Okes and you may be separately charged by the
           applicable health care organization(s) and/or provider(s) for such
-          services. In the event that your credit card expires or ForMars, our
+          services. In the event that your credit card expires or Okes, our
           affiliates, or our third-party payment processors are unable to process
           your payment, you may receive notice for you to provide an alternative
-          payment method. ForMars and/or the Provider or Pharmacy Network have no
+          payment method. Okes and/or the Provider or Pharmacy Network have no
           obligation to provide any health care services or pharmacy services
           unless and until full payment has been received and/or verified. You
           are responsible for keeping your payment information (such as credit
@@ -771,15 +778,15 @@ export function TermsOfServiceContent() {
         <p>
           Members acknowledge that all plans are subject to the availability of
           treatments, supply factors, and external circumstances beyond
-          ForMars&apos;s control and of its network providers and pharmacies. If
-          a member&apos;s prescribed treatment becomes unavailable, ForMars&apos;s
+          Okes&apos;s control and of its network providers and pharmacies. If
+          a member&apos;s prescribed treatment becomes unavailable, Okes&apos;s
           Providers may recommend suitable alternative treatments. Members may
           choose to accept an alternative treatment or request a refund in
           accordance with the following terms:
         </p>
         <PolicySubsection title="Refunds for Unavailable Products">
           <p>
-            If ForMars, through its Pharmacy Network, cannot fulfill a treatment
+            If Okes, through its Pharmacy Network, cannot fulfill a treatment
             plan due to supply shortages, FDA regulations, or other factors outside
             its control, customers are eligible for a prorated refund. The refund
             will be calculated based on the unshipped portion of the listed
@@ -790,12 +797,12 @@ export function TermsOfServiceContent() {
         <PolicySubsection title="Switching to an Alternative Treatment">
           <p>
             Members may choose to request a credit in lieu of refund to their
-            ForMars account to switch to another available and eligible treatment
+            Okes account to switch to another available and eligible treatment
             plan if their preferred option is unavailable.
           </p>
         </PolicySubsection>
         <p>
-          ForMars is committed to providing clear, fair, and transparent refund
+          Okes is committed to providing clear, fair, and transparent refund
           processes. Refunds will be processed within 30 days of an approved
           request.
         </p>
@@ -821,7 +828,7 @@ export function TermsOfServiceContent() {
           these Terms of Service.
         </p>
         <p>
-          ForMars may terminate or suspend any of the rights granted by these
+          Okes may terminate or suspend any of the rights granted by these
           Terms of Service and your access to and use of the Services with or
           without prior notice, for any reason, and at any time, including for
           violations of these Terms of Service. The following provisions survive
@@ -832,10 +839,10 @@ export function TermsOfServiceContent() {
           provision that would survive by virtue of its application.
         </p>
         <p>
-          Subject to applicable law, ForMars reserves the right to maintain,
+          Subject to applicable law, Okes reserves the right to maintain,
           delete, or destroy all communications and materials posted or uploaded
           to the Services pursuant to its internal record retention and/or content
-          destruction policies. After such termination, ForMars will have no
+          destruction policies. After such termination, Okes will have no
           further obligation to provide the Services, except to the extent
           Provider or Pharmacy Network is obligated to provide you access to
           your health records or is required to provide you with continuing care
@@ -843,8 +850,8 @@ export function TermsOfServiceContent() {
           You agree that if your use of the Services is terminated pursuant to
           these Terms of Service, you will not attempt to use the Services in any
           way, and further agree that if you violate this restriction after such
-          termination, you will indemnify and hold ForMars harmless from any and
-          all liability that ForMars may incur therefore.
+          termination, you will indemnify and hold Okes harmless from any and
+          all liability that Okes may incur therefore.
         </p>
       </PolicySection>
 
@@ -852,10 +859,10 @@ export function TermsOfServiceContent() {
         <PolicyWarning>
           <p>
             IMPORTANT NOTE: PLEASE READ THIS SECTION CAREFULLY BECAUSE IT REQUIRES
-            YOU AND FORMARS TO RESOLVE ALL DISPUTES BETWEEN US THROUGH BINDING
+            YOU AND OKES TO RESOLVE ALL DISPUTES BETWEEN US THROUGH BINDING
             INDIVIDUAL ARBITRATION AND LIMITS THE MANNER IN WHICH YOU CAN SEEK
-            RELIEF FROM FORMARS. YOU UNDERSTAND AND AGREE THAT, BY ENTERING INTO
-            THESE TERMS OF SERVICE, YOU AND FORMARS ARE EACH WAIVING THE RIGHT TO
+            RELIEF FROM OKES. YOU UNDERSTAND AND AGREE THAT, BY ENTERING INTO
+            THESE TERMS OF SERVICE, YOU AND OKES ARE EACH WAIVING THE RIGHT TO
             A TRIAL BY JURY AND THE RIGHT TO PARTICIPATE IN A CLASS ACTION.
           </p>
         </PolicyWarning>
@@ -875,7 +882,7 @@ export function TermsOfServiceContent() {
         <PolicySubsection title="Dispute Resolution">
           <p>
             Except as described in the &quot;Exceptions&quot; section below, you
-            and ForMars agree that every dispute arising in connection with these
+            and Okes agree that every dispute arising in connection with these
             Terms of Service, the Services, or communications from us will be
             resolved through binding arbitration. Arbitration uses a neutral
             arbitrator instead of a judge or jury, is less formal than a court
@@ -916,7 +923,7 @@ export function TermsOfServiceContent() {
             Arbitration Rules (collectively, &quot;AAA Rules&quot;) as modified by
             these Terms of Service. The AAA Rules and filing forms are available
             online at www.adr.org, by calling the AAA at +1-800-778-7879, or by
-            contacting ForMars.
+            contacting Okes.
           </p>
         </PolicySubsection>
 
@@ -926,10 +933,10 @@ export function TermsOfServiceContent() {
             notice of the dispute to the other party by certified U.S. Mail or by
             Federal Express (signature required) or, only if that other party has
             not provided a current physical address, then by electronic mail
-            (&quot;Notice of Arbitration&quot;). ForMars&apos;s address for Notice
-            is: ForMars, 30 N Gould St. Suite 63027 Sheridan, WY 82801 Attention:
+            (&quot;Notice of Arbitration&quot;). Okes&apos;s address for Notice
+            is: Okes, 2695 N Military Trl Ste 22-1007, West Palm Beach, FL 33409 Attention:
             General Counsel. A copy of all Notices of Arbitration must also be
-            sent to ForMars via email to legal@formars.care. The Notice of
+            sent to Okes via email to legal@okes.care. The Notice of
             Arbitration must:
           </p>
           <PolicyList
@@ -942,17 +949,17 @@ export function TermsOfServiceContent() {
           <p>
             The parties will make good faith efforts to resolve the claim
             directly, but if the parties do not reach an agreement to do so within
-            30 days after the Notice of Arbitration is received, you or ForMars
+            30 days after the Notice of Arbitration is received, you or Okes
             may commence an arbitration proceeding. If you commence arbitration in
-            accordance with these Terms, ForMars will reimburse you for your
+            accordance with these Terms, Okes will reimburse you for your
             payment of the filing fee, unless your claim is for more than US
-            $10,000 or if ForMars has received 25 or more similar demands for
+            $10,000 or if Okes has received 25 or more similar demands for
             arbitration, in which case the payment of any fees will be decided by
             the AAA Rules. If the arbitrator finds that either the substance of the
             claim or the relief sought in the Demand is frivolous or brought for an
             improper purpose (as measured by the standards set forth in Federal
             Rule of Civil Procedure 11(b)), then the payment of all fees will be
-            governed by the AAA Rules and ForMars may seek reimbursement for any
+            governed by the AAA Rules and Okes may seek reimbursement for any
             fees paid to AAA.
           </p>
         </PolicySubsection>
@@ -973,7 +980,7 @@ export function TermsOfServiceContent() {
           />
           <p>
             During the arbitration, the amount of any settlement offer made by you
-            or ForMars must not be disclosed to the arbitrator until after the
+            or Okes must not be disclosed to the arbitrator until after the
             arbitrator makes a final decision and award, if any. Regardless of the
             manner in which the arbitration is conducted, the arbitrator must issue
             a reasoned written decision sufficient to explain the essential
@@ -1006,9 +1013,9 @@ export function TermsOfServiceContent() {
 
         <PolicySubsection title="Limited Time to File Claims">
           <p>
-            TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IF YOU OR FORMARS
+            TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IF YOU OR OKES
             WANTS TO ASSERT A DISPUTE AGAINST THE OTHER THAT IS SUBJECT TO
-            ARBITRATION PURSUANT TO THESE TERMS OF SERVICE, THEN YOU OR FORMARS
+            ARBITRATION PURSUANT TO THESE TERMS OF SERVICE, THEN YOU OR OKES
             MUST COMMENCE SUCH DISPUTE BY DELIVERY OF A NOTICE OF ARBITRATION
             WITHIN ONE (1) YEAR AFTER THE DISPUTE ARISES — OR IT WILL BE FOREVER
             BARRED.
@@ -1018,7 +1025,7 @@ export function TermsOfServiceContent() {
         <PolicySubsection title="Severability">
           <p>
             All parts of these Terms of Service apply to the maximum extent
-            permitted by law. ForMars and you both agree that if we cannot enforce
+            permitted by law. Okes and you both agree that if we cannot enforce
             a part of this contract as written, then that part will be replaced
             with terms that most closely match the intent of the part we cannot
             enforce, to the extent permitted by law. The invalidity of part of
@@ -1031,57 +1038,57 @@ export function TermsOfServiceContent() {
 
       <PolicySection id="communications" title="Communications by Text Message and Email">
         <p>
-          By opting-in to receive text (SMS) messages from ForMars or by sending
-          ForMars an initial text message (an &quot;SMS Enrollment&quot;), you
-          consent to receiving text messages regarding your ForMars account and use
+          By opting-in to receive text (SMS) messages from Okes or by sending
+          Okes an initial text message (an &quot;SMS Enrollment&quot;), you
+          consent to receiving text messages regarding your Okes account and use
           of the Services. These text messages may include order confirmations,
           shipping notifications, messages from your healthcare provider, and other
           transactional messages, as well as promotional and marketing
           notifications, to the extent you have opted-in to receive such messages
-          from ForMars.
+          from Okes.
         </p>
         <p>With your SMS Enrollment, you represent and understand that:</p>
         <PolicyList
           items={[
             "You are the owner or authorized user of the mobile device you used in order to initiate the SMS Enrollment.",
-            "You are authorized to approve any applicable charges in connection with the text messages you send to and receive from ForMars.",
-            "You will be responsible for all messaging and other data charges that may apply for any text messages sent to you from ForMars, or from ForMars to you.",
-            "Neither ForMars, nor your or ForMars's mobile carriers, will be liable for delayed or undelivered messages.",
+            "You are authorized to approve any applicable charges in connection with the text messages you send to and receive from Okes.",
+            "You will be responsible for all messaging and other data charges that may apply for any text messages sent to you from Okes, or from Okes to you.",
+            "Neither Okes, nor your or Okes's mobile carriers, will be liable for delayed or undelivered messages.",
           ]}
         />
         <p>
           Note that access to the Services is not conditioned upon your consent to
-          receive marketing or promotional text messages from ForMars, and you can
-          opt-out of any of ForMars&apos;s SMS services at any time by texting
+          receive marketing or promotional text messages from Okes, and you can
+          opt-out of any of Okes&apos;s SMS services at any time by texting
           &quot;STOP&quot; to the message received, from the mobile device that is
           subscribed to receive the SMS messages. After you send the text message
           &quot;STOP&quot; to us, we may send you one final text message to
           confirm that you have been unsubscribed. If you have opted-in to receive
-          more than one type of text message from ForMars, you will need to
-          opt-out of each ForMars SMS service to which you are subscribed. Until
+          more than one type of text message from Okes, you will need to
+          opt-out of each Okes SMS service to which you are subscribed. Until
           you have done so, you may continue to receive the types of text messages
-          from ForMars that you have opted-in to receive but have not unsubscribed
+          from Okes that you have opted-in to receive but have not unsubscribed
           from.
         </p>
         <p>
-          You also understand that while ForMars takes your privacy and the
+          You also understand that while Okes takes your privacy and the
           security of your health and other sensitive information very seriously,
           the transmission of information over the internet and mobile networks is
           not 100% secure. Text messages and emails that you send to or receive
-          from ForMars are not encrypted, which means that it is possible they may
+          from Okes are not encrypted, which means that it is possible they may
           be intercepted by third parties. If you choose to send or receive
           information about your health or any other sensitive information by text
           message or email, you do so at your own risk. By initiating an SMS
-          Enrollment, you consent to sending text messages to ForMars, and
-          receiving text messages from ForMars, which are not encrypted. Likewise,
-          by emailing ForMars or giving ForMars your email, you consent to
-          receiving unencrypted emails messages from ForMars.
+          Enrollment, you consent to sending text messages to Okes, and
+          receiving text messages from Okes, which are not encrypted. Likewise,
+          by emailing Okes or giving Okes your email, you consent to
+          receiving unencrypted emails messages from Okes.
         </p>
         <p>
-          If you are experiencing any issues with ForMars&apos;s text messaging or
+          If you are experiencing any issues with Okes&apos;s text messaging or
           email services, or if you have any concerns about sending or receiving
           any sensitive information through text or email, please contact us
-          directly at legal@formars.care. If you have questions specific to your
+          directly at legal@okes.care. If you have questions specific to your
           text or data plan, please contact your wireless provider.
         </p>
       </PolicySection>
@@ -1089,10 +1096,10 @@ export function TermsOfServiceContent() {
       <PolicySection id="miscellaneous" title="Miscellaneous Terms">
         <PolicySubsection title="No Waiver">
           <p>
-            No waiver by ForMars of any term or condition set forth in these Terms
+            No waiver by Okes of any term or condition set forth in these Terms
             of Service shall be deemed a further or continuing waiver of such term
             or condition or a waiver of any other term or condition, and any
-            failure by ForMars to assert a right or provision under these Terms of
+            failure by Okes to assert a right or provision under these Terms of
             Service shall not constitute a waiver of such right or provision.
           </p>
         </PolicySubsection>
@@ -1121,10 +1128,10 @@ export function TermsOfServiceContent() {
         <PolicySubsection title="Assignment">
           <p>
             You may not assign any of your rights under these Terms of Service, and
-            any such attempt will be null and void. ForMars and its affiliates may,
+            any such attempt will be null and void. Okes and its affiliates may,
             in their individual discretion, transfer, without further consent or
             notification, all contractual rights and obligations pursuant to these
-            Terms of Service if some or all of the business of ForMars is
+            Terms of Service if some or all of the business of Okes is
             transferred to another entity by way of merger, sale of its assets, or
             otherwise.
           </p>
@@ -1139,11 +1146,11 @@ export function TermsOfServiceContent() {
 
         <PolicySubsection title="Entire Agreement">
           <p>
-            This is the entire agreement between you and ForMars relating to the
+            This is the entire agreement between you and Okes relating to the
             subject matter herein and supersedes all previous communications,
             representations, understandings, and agreements, either oral or written,
             between the parties with respect to said subject matter, excluding any
-            other agreements that you may have entered into with ForMars.
+            other agreements that you may have entered into with Okes.
           </p>
         </PolicySubsection>
       </PolicySection>
@@ -1152,10 +1159,10 @@ export function TermsOfServiceContent() {
         <p>
           Questions about the Terms of Service should be sent to us at{" "}
           <a
-            href="mailto:legal@formars.care"
+            href="mailto:legal@okes.care"
             className="text-primary underline underline-offset-4"
           >
-            legal@formars.care
+            legal@okes.care
           </a>
           .
         </p>
@@ -1171,18 +1178,20 @@ export function TermsOfServiceContent() {
             contact information.
           </p>
         </PolicySubsection>
-        <PolicySubsection title="ForMars contact information">
-          <p>Should you have any questions, ForMars may be reached at:</p>
+        <PolicySubsection title="Okes contact information">
+          <p>Should you have any questions, Okes may be reached at:</p>
           <p>
             Email:{" "}
             <a
-              href="mailto:legal@formars.care"
+              href="mailto:legal@okes.care"
               className="text-primary underline underline-offset-4"
             >
-              legal@formars.care
+              legal@okes.care
             </a>
           </p>
-          <p>Address: 30 N Gould St. Suite 63027 Sheridan, WY 82801</p>
+          <p>
+            Address: 2695 N Military Trl Ste 22-1007, West Palm Beach, FL 33409
+          </p>
         </PolicySubsection>
       </PolicySection>
     </>

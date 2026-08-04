@@ -6,22 +6,24 @@ const siteDescription =
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.VERCEL_URL
-      ? `https://${process.env.VERCEL_URL}`
-      : "https://formars.care",
+    process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : process.env.VERCEL_URL
+        ? `https://${process.env.VERCEL_URL}`
+        : "https://okes.vercel.app",
   ),
-  title: "MARS | Doctor-Prescribed TRT",
+  title: "Okes | Doctor-Prescribed TRT",
   description: siteDescription,
   openGraph: {
-    title: "MARS | Doctor-Prescribed TRT",
+    title: "Okes | Doctor-Prescribed TRT",
     description: siteDescription,
-    siteName: "MARS",
+    siteName: "Okes",
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "MARS | Doctor-Prescribed TRT",
+    title: "Okes | Doctor-Prescribed TRT",
     description: siteDescription,
   },
 };

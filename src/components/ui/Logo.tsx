@@ -16,7 +16,7 @@ export function Logo({ className, onDark = true }: LogoProps) {
           onDark ? "text-on-dark" : "text-primary",
         )}
       >
-        MARS
+        Okes
       </span>
     </div>
   );

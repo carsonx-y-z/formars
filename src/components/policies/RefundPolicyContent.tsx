@@ -3,7 +3,7 @@ import {
   PolicyWarning,
 } from "@/components/layout/PolicyLayout";
 
-const supportEmail = "support@formars.care";
+const supportEmail = "support@okes.care";
 
 export function RefundPolicyContent() {
   return (

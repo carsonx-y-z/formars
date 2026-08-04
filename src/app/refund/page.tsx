@@ -3,8 +3,8 @@ import { RefundPolicyContent } from "@/components/policies/RefundPolicyContent";
 import { PolicyLayout } from "@/components/layout/PolicyLayout";
 
 export const metadata: Metadata = {
-  title: "Refund Policy | MARS",
-  description: "Refund and return policy for ForMars telehealth services.",
+  title: "Refund Policy | Okes",
+  description: "Refund and return policy for Okes telehealth services.",
 };
 
 export default function RefundPage() {

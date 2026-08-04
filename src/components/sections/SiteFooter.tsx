@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { Section } from "@/components/layout/Section";
@@ -85,7 +84,7 @@ export function SiteFooter() {
           </RevealItem>
           <RevealItem>
             <div className="flex flex-col gap-4 pb-10 text-sm sm:flex-row sm:items-center sm:justify-between">
-              <p className="font-body text-sm">@2026 MARS Rights Reserved.</p>
+              <p className="font-body text-sm">@2026 Okes Rights Reserved.</p>
               <div className="flex flex-wrap gap-x-6 gap-y-2">
                 {footerNav.legal.map((link) => (
                   <Link
@@ -103,15 +102,13 @@ export function SiteFooter() {
       </Container>
 
       <RevealGroup start="top 95%">
-        <RevealItem aria-hidden className="w-full">
-          <Image
-            src="/images/footer-mars-logo.png"
-            alt=""
-            width={1024}
-            height={367}
-            className="h-auto w-full"
-            priority={false}
-          />
+        <RevealItem
+          aria-hidden
+          className="w-full overflow-hidden px-[var(--space-page-x)] pb-4 pt-2"
+        >
+          <p className="select-none text-center font-display text-[clamp(4.5rem,22vw,18rem)] font-bold leading-none tracking-tight text-on-dark">
+            OKES
+          </p>
         </RevealItem>
       </RevealGroup>
     </Section>

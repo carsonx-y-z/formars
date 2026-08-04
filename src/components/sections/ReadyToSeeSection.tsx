@@ -1,6 +1,6 @@
 import { Container } from "@/components/layout/Container";
 import { Section } from "@/components/layout/Section";
-import { MarsLineIcon, TodayLineIcon } from "@/components/icons/CapabilityLines";
+import { OkesLineIcon, TodayLineIcon } from "@/components/icons/CapabilityLines";
 import { Button } from "@/components/ui/Button";
 
 type ReadyToSeeSectionProps = {
@@ -25,7 +25,7 @@ export function ReadyToSeeSection({ productName }: ReadyToSeeSectionProps) {
               you&apos;re capable of?
             </h2>
             <p className="font-body text-base font-light leading-5 text-on-dark/85 sm:text-lg">
-              Find out if you qualify for MARS {productName} instantly.
+              Find out if you qualify for Okes {productName} instantly.
             </p>
           </div>
 
@@ -41,9 +41,9 @@ export function ReadyToSeeSection({ productName }: ReadyToSeeSectionProps) {
             </div>
 
             <div className="flex min-h-[18rem] flex-col rounded-[1.5rem] border border-white/25 bg-black/20 p-6 backdrop-blur-sm sm:min-h-[20rem]">
-              <p className="font-body text-base text-on-dark">With MARS:</p>
+              <p className="font-body text-base text-on-dark">With Okes:</p>
               <div className="flex flex-1 items-center justify-center px-2 py-4">
-                <MarsLineIcon className="h-auto w-full max-w-[16rem] text-on-dark" />
+                <OkesLineIcon className="h-auto w-full max-w-[16rem] text-on-dark" />
               </div>
               <p className="font-body text-sm font-light leading-5 text-on-dark/80">
                 Optimized levels, peak physical performance, and super drive.

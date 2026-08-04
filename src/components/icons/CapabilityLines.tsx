@@ -19,7 +19,7 @@ export function TodayLineIcon({ className }: { className?: string }) {
   );
 }
 
-export function MarsLineIcon({ className }: { className?: string }) {
+export function OkesLineIcon({ className }: { className?: string }) {
   return (
     <svg
       width="254"

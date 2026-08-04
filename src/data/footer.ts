@@ -9,8 +9,8 @@ export const footerNav = {
   customerService: {
     title: "For customer service:",
     phone: "(305) 351 - 4477",
-    general: "contact@formars.care",
-    support: "support@formars.care",
+    general: "contact@okes.care",
+    support: "support@okes.care",
   },
   legal: [
     { label: "Terms of Service", href: "/terms" },
